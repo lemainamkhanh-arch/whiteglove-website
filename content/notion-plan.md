@@ -1,11 +1,11 @@
 ---
 title: "Kế hoạch content từ Notion"
-updated: "2026-11-27T01:02:33.414Z"
+updated: "2026-11-30T01:08:00.822Z"
 ---
 
 > File này được tạo tự động từ database SEO Content Plan trên Notion. Sửa nội dung/bài trong Notion rồi sync để cập nhật site; đổi Trạng thái sang **Đã duyệt** để publish bài mới.
 
-## Ý tưởng (22)
+## Ý tưởng (21)
 
 - Đèn Murano: Barovier&Toso, Venini — thủy tinh Ý dễ vỡ, đóng thùng riêng thế nào?
 - Đá tự nhiên Antolini từ Ý: nhập nguyên khối, bảo hiểm và lắp đặt
@@ -23,7 +23,6 @@ updated: "2026-11-27T01:02:33.414Z"
 - Case study: Nhập + giao lắp trọn gói bộ nội thất Ý cho biệt thự tại TP.HCM
 - Quy trình giao & lắp đặt nội thất cho dự án khách sạn/resort
 - Nhập nội thất khách sạn từ Trung Quốc: chi phí, thủ tục, checklist
-- Kinh nghiệm mua hàng trên 1688/Taobao không bị lừa (dành cho nội thất)
 - Rủi ro pháp lý khi nhập hàng không chính ngạch — case study thực tế
 - Cách đọc báo giá & hợp đồng với supplier Trung Quốc — tránh phí ẩn
 - So sánh: Tự nhập vs thuê forwarder vs ủy thác nhập khẩu — bảng chi phí thực tế
@@ -40,9 +39,9 @@ updated: "2026-11-27T01:02:33.414Z"
 
 ## Đã duyệt (1)
 
-- Đặt hàng châu Âu thanh toán bằng EUR: chốt tỷ giá thế nào để không lỗ
+- Kinh nghiệm mua hàng trên 1688/Taobao không bị lừa (dành cho nội thất)
 
-## Đã publish (46)
+## Đã publish (47)
 
 - Sub-Zero & Wolf: vì sao phải nhập khẩu và cần chuẩn bị gì? — [https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/](https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/)
 - Fhiaba — tủ lạnh âm tủ chuẩn Ý: lưu ý điện áp, tản nhiệt và bảo hành khi về Việt Nam — [https://whiteglove.vn/blog/fhiaba-tu-lanh-am-tu-chuan-y-luu-y-dien-ap-tan-nhiet-va-bao-hanh-khi-ve-viet-nam/](https://whiteglove.vn/blog/fhiaba-tu-lanh-am-tu-chuan-y-luu-y-dien-ap-tan-nhiet-va-bao-hanh-khi-ve-viet-nam/)
@@ -50,6 +49,7 @@ updated: "2026-11-27T01:02:33.414Z"
 - Officine Gullo — bếp inox thủ công Ý: nhập khẩu nguyên bộ gồm những gì? — [https://whiteglove.vn/blog/officine-gullo-bep-inox-thu-cong-y-nhap-khau-nguyen-bo-gom-nhung-gi/](https://whiteglove.vn/blog/officine-gullo-bep-inox-thu-cong-y-nhap-khau-nguyen-bo-gom-nhung-gi/)
 - Bếp La Cornue của Pháp: vì sao Việt Nam chỉ có thể nhập khẩu? — [https://whiteglove.vn/blog/bep-la-cornue-cua-phap-vi-sao-viet-nam-chi-co-the-nhap-khau/](https://whiteglove.vn/blog/bep-la-cornue-cua-phap-vi-sao-viet-nam-chi-co-the-nhap-khau/)
 - Cách chia nguồn hàng cho một dự án nội thất: món nào nhập châu Âu, món nào nhập Trung Quốc — [https://whiteglove.vn/blog/chia-nguon-hang-du-an-noi-that/](https://whiteglove.vn/blog/chia-nguon-hang-du-an-noi-that/)
+- Đặt hàng châu Âu thanh toán bằng EUR: chốt tỷ giá thế nào để không lỗ — [https://whiteglove.vn/blog/chot-ty-gia-eur-nhap-hang-chau-au/](https://whiteglove.vn/blog/chot-ty-gia-eur-nhap-hang-chau-au/)
 - Làm việc với xưởng nội thất Ý: made-to-order, đặt cọc và lead time 12–20 tuần — [https://whiteglove.vn/blog/lam-viec-voi-xuong-noi-that-y/](https://whiteglove.vn/blog/lam-viec-voi-xuong-noi-that-y/)
 - Sofa dài 3m từ Ý có vừa container 20ft? Bài toán oversize khi nhập nội thất châu Âu — [https://whiteglove.vn/blog/sofa-3m-container-20ft-oversize/](https://whiteglove.vn/blog/sofa-3m-container-20ft-oversize/)
 - Nhập nội thất từ Tây Ban Nha: cụm sofa Yecla và gốm Valencia — [https://whiteglove.vn/blog/nhap-noi-that-tay-ban-nha/](https://whiteglove.vn/blog/nhap-noi-that-tay-ban-nha/)
