@@ -4,7 +4,7 @@ description: "7 dấu hiệu nhận biết supplier lừa đảo trên 1688 và 
 slug: kinh-nghiem-mua-1688-taobao-khong-bi-lua-noi-that
 category: "Hướng dẫn & checklist"
 created: "2026-08-11T04:30:00.000Z"
-date: 2026-10-29
+date: 2026-11-30
 keyword: "kinh nghiệm mua hàng trên 1688/taobao không bị lừa (dành cho nội thất)"
 draft: false
 ---
