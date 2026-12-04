@@ -1,11 +1,11 @@
 ---
 title: "Kế hoạch content từ Notion"
-updated: "2026-12-03T01:01:39.446Z"
+updated: "2026-12-04T01:02:11.293Z"
 ---
 
 > File này được tạo tự động từ database SEO Content Plan trên Notion. Sửa nội dung/bài trong Notion rồi sync để cập nhật site; đổi Trạng thái sang **Đã duyệt** để publish bài mới.
 
-## Ý tưởng (19)
+## Ý tưởng (18)
 
 - Đèn Murano: Barovier&Toso, Venini — thủy tinh Ý dễ vỡ, đóng thùng riêng thế nào?
 - Đá tự nhiên Antolini từ Ý: nhập nguyên khối, bảo hiểm và lắp đặt
@@ -14,7 +14,6 @@ updated: "2026-12-03T01:01:39.446Z"
 - Vòi và sen cao cấp Đức – Đan Mạch: Dornbracht, Vola — vì sao phải nhập và lưu ý phụ tùng
 - Thiết bị phòng tắm cổ điển Anh – Ý: Devon&Devon, Catchpole & Rye và chuyện nhập hàng nặng, dễ vỡ
 - Đi hội chợ nội thất châu Âu để chọn nguồn: Salone del Mobile, imm Cologne, Maison&Objet, Hábitat Valencia
-- Nội thất Thổ Nhĩ Kỳ: gần châu Âu nhưng không có ưu đãi EVFTA
 - Tổng hợp: Chi phí ẩn khi nhập nội thất Trung Quốc mà người mới thường bỏ qua
 - Review các xưởng nội thất Phật Sơn — chất lượng, giá, cách làm việc
 - Cách kiểm tra supplier Trung Quốc có đáng tin không (5 bước kiểm chứng)
@@ -37,10 +36,11 @@ updated: "2026-12-03T01:01:39.446Z"
 
 ## Đã duyệt (1)
 
-- Nội thất Ý không có showroom chính hãng: Poliform, Minotti, Giorgetti — nhập khẩu khác gì mua qua trung gian?
+- Nội thất Thổ Nhĩ Kỳ: gần châu Âu nhưng không có ưu đãi EVFTA
 
-## Đã publish (49)
+## Đã publish (50)
 
+- Nội thất Ý không có showroom chính hãng: Poliform, Minotti, Giorgetti — nhập khẩu khác gì mua qua trung gian? — [https://whiteglove.vn/blog/noi-that-y-khong-co-showroom-chinh-hang-poliform-minotti-giorgetti-nhap-khau-kha/](https://whiteglove.vn/blog/noi-that-y-khong-co-showroom-chinh-hang-poliform-minotti-giorgetti-nhap-khau-kha/)
 - Sub-Zero & Wolf: vì sao phải nhập khẩu và cần chuẩn bị gì? — [https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/](https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/)
 - Fhiaba — tủ lạnh âm tủ chuẩn Ý: lưu ý điện áp, tản nhiệt và bảo hành khi về Việt Nam — [https://whiteglove.vn/blog/fhiaba-tu-lanh-am-tu-chuan-y-luu-y-dien-ap-tan-nhiet-va-bao-hanh-khi-ve-viet-nam/](https://whiteglove.vn/blog/fhiaba-tu-lanh-am-tu-chuan-y-luu-y-dien-ap-tan-nhiet-va-bao-hanh-khi-ve-viet-nam/)
 - Lacanche — bếp gang Pháp: kích thước, điện áp và cách nhập an toàn — [https://whiteglove.vn/blog/lacanche-bep-gang-phap-kich-thuoc-dien-ap-va-cach-nhap-an-toan/](https://whiteglove.vn/blog/lacanche-bep-gang-phap-kich-thuoc-dien-ap-va-cach-nhap-an-toan/)
