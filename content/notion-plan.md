@@ -1,11 +1,11 @@
 ---
 title: "Kế hoạch content từ Notion"
-updated: "2026-12-07T01:01:23.104Z"
+updated: "2026-12-15T01:07:40.165Z"
 ---
 
 > File này được tạo tự động từ database SEO Content Plan trên Notion. Sửa nội dung/bài trong Notion rồi sync để cập nhật site; đổi Trạng thái sang **Đã duyệt** để publish bài mới.
 
-## Ý tưởng (17)
+## Ý tưởng (16)
 
 - Đèn Murano: Barovier&Toso, Venini — thủy tinh Ý dễ vỡ, đóng thùng riêng thế nào?
 - Đá tự nhiên Antolini từ Ý: nhập nguyên khối, bảo hiểm và lắp đặt
@@ -20,7 +20,6 @@ updated: "2026-12-07T01:01:23.104Z"
 - Case study: Nhập + giao lắp trọn gói bộ nội thất Ý cho biệt thự tại TP.HCM
 - Quy trình giao & lắp đặt nội thất cho dự án khách sạn/resort
 - Nhập nội thất khách sạn từ Trung Quốc: chi phí, thủ tục, checklist
-- Cách đọc báo giá & hợp đồng với supplier Trung Quốc — tránh phí ẩn
 - So sánh: Tự nhập vs thuê forwarder vs ủy thác nhập khẩu — bảng chi phí thực tế
 - White glove delivery khác gì giao hàng thường? So sánh chi tiết
 - Thuê dịch vụ lắp đặt đồ nội thất nhập khẩu: quy trình đặt lịch
@@ -35,9 +34,9 @@ updated: "2026-12-07T01:01:23.104Z"
 
 ## Đã duyệt (1)
 
-- Rủi ro pháp lý khi nhập hàng không chính ngạch — case study thực tế
+- Cách đọc báo giá & hợp đồng với supplier Trung Quốc — tránh phí ẩn
 
-## Đã publish (51)
+## Đã publish (52)
 
 - Nội thất Ý không có showroom chính hãng: Poliform, Minotti, Giorgetti — nhập khẩu khác gì mua qua trung gian? — [https://whiteglove.vn/blog/noi-that-y-khong-co-showroom-chinh-hang-poliform-minotti-giorgetti-nhap-khau-kha/](https://whiteglove.vn/blog/noi-that-y-khong-co-showroom-chinh-hang-poliform-minotti-giorgetti-nhap-khau-kha/)
 - Sub-Zero & Wolf: vì sao phải nhập khẩu và cần chuẩn bị gì? — [https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/](https://whiteglove.vn/blog/sub-zero-wolf-vi-sao-phai-nhap-khau-va-can-chuan-bi-gi/)
@@ -64,6 +63,7 @@ updated: "2026-12-07T01:01:23.104Z"
 - Kinh doanh photobooth: Chi phí đầu tư, mô hình vận hành và cách nhập thiết bị — [https://whiteglove.vn/blog/kinh-doanh-photobooth-chi-phi-mo-photobooth/](https://whiteglove.vn/blog/kinh-doanh-photobooth-chi-phi-mo-photobooth/)
 - Bảo hiểm hàng hóa giá trị cao khi vận chuyển quốc tế — có đáng không? — [https://whiteglove.vn/blog/bao-hiem-hang-hoa-gia-tri-cao-van-chuyen-quoc-te/](https://whiteglove.vn/blog/bao-hiem-hang-hoa-gia-tri-cao-van-chuyen-quoc-te/)
 - Kinh nghiệm mua hàng trên 1688/Taobao không bị lừa (dành cho nội thất) — [https://whiteglove.vn/blog/kinh-nghiem-mua-1688-taobao-khong-bi-lua-noi-that/](https://whiteglove.vn/blog/kinh-nghiem-mua-1688-taobao-khong-bi-lua-noi-that/)
+- Rủi ro pháp lý khi nhập hàng không chính ngạch — case study thực tế — [https://whiteglove.vn/blog/rui-ro-phap-ly-nhap-hang-khong-chinh-ngach/](https://whiteglove.vn/blog/rui-ro-phap-ly-nhap-hang-khong-chinh-ngach/)
 - Hóa đơn VAT trong nhập khẩu: tại sao quan trọng với doanh nghiệp? — [https://whiteglove.vn/blog/hoa-don-vat-trong-nhap-khau-tai-sao-quan-trong/](https://whiteglove.vn/blog/hoa-don-vat-trong-nhap-khau-tai-sao-quan-trong/)
 - Tờ khai hải quan cho hàng nội thất: hướng dẫn điền từng bước — [https://whiteglove.vn/blog/to-khai-hai-quan-noi-that-huong-dan-tung-buoc/](https://whiteglove.vn/blog/to-khai-hai-quan-noi-that-huong-dan-tung-buoc/)
 - CO/CQ là gì? Khi nào cần cho hàng nội thất nhập khẩu? — [https://whiteglove.vn/blog/co-cq-la-gi-khi-nao-can-cho-noi-that-nhap-khau/](https://whiteglove.vn/blog/co-cq-la-gi-khi-nao-can-cho-noi-that-nhap-khau/)
